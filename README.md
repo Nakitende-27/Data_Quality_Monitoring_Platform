@@ -2,18 +2,13 @@
 
 ## 1. Project Overview
 
-The Data Quality Monitoring and Validation Platform is a Python-based application developed to help users assess, monitor and improve the quality of datasets.
-
-The platform allows users to upload CSV and Excel files, examine dataset characteristics, configure validation rules, identify data quality issues, calculate quality scores and receive suggestions for possible corrections.
-
+The Data Quality Monitoring and Validation Platform is a Python-based application developed to help users assess, monitor and improve the quality of datasets. The platform allows users to upload CSV and Excel files, examine dataset characteristics, configure validation rules, identify data quality issues, calculate quality scores and receive suggestions for possible corrections.
 Users can review each suggested correction individually by approving or rejecting it. Approved corrections are applied to a separate working copy, ensuring that the original uploaded dataset remains unchanged.
-
 The application is built using Python, Streamlit and pandas, following object-oriented programming principles.
 
 ## 2. Project Objectives
 
 The main objectives of the project are to:
-
 - Develop an application that accepts CSV and Excel datasets.
 - Profile datasets to understand their structure and characteristics.
 - Implement configurable data validation rules.
@@ -143,7 +138,7 @@ Data_Quality_Monitoring_Platform/
 - pip package manager.
 - Visual Studio Code or another Python-compatible development environment.
 
-### Step 1: Clone or download the project
+### Step 1: Download the project
 
 Obtain the project files and open the project directory in your development environment.
 
@@ -213,34 +208,3 @@ The platform follows this general workflow:
 9. The review manager applies approved corrections to a separate working dataset.
 10. The report exporter generates downloadable reports.
 
-## 9. Object-Oriented Programming Design
-
-The project applies object-oriented programming principles through the use of classes and modular components.
-
-Key examples include:
-
-- **Encapsulation:** Related data and operations are organised within classes such as `DatasetLoader`, `ValidationEngine` and `ReviewManager`.
-- **Abstraction:** The base validation rule defines a common interface for individual validation rules.
-- **Inheritance:** Specific validation rules extend the shared validation rule base class.
-- **Polymorphism:** The validation engine executes different validation rule implementations through a common interface.
-
-The application also uses data classes to represent validation findings and correction suggestions.
-
-## 10. Current Limitations
-
-The platform has some limitations:
-
-- Automatic correction recommendations are available only for selected issue types.
-- Users must review correction suggestions before they are applied.
-- Validation rules depend on the configuration supplied by the user.
-- The application currently supports CSV and `.xlsx` file formats.
-- The overall quality score is an aggregate measure and may not capture every dimension of dataset quality.
-- Empty datasets currently receive a quality score of 0%.
-
-## 11. Conclusion
-
-The Data Quality Monitoring and Validation Platform provides an integrated approach to examining and improving dataset quality.
-
-By combining dataset profiling, configurable validation, quality scoring, correction recommendations, user review and report generation, the application helps users identify potential data quality problems and make informed decisions about correcting them.
-
-The modular design also supports future improvements and the addition of further validation and data management capabilities.
